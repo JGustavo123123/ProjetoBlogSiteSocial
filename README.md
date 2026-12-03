@@ -1,2 +1,2 @@
 # ProjetoBlogSiteSocial
-Um projeto para o blog social ;)
+Projeto Blog melhorado para aplicações para um site social.
